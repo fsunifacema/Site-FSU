@@ -35,7 +35,7 @@ export function TeamSection() {
                 <span className="developer-card-art has-photo" aria-hidden="true">
                   <Image
                     src="/assets/images/thiago.webp"
-                    width={600}
+                    width={424}
                     height={800}
                     sizes="(max-width: 640px) 80vw, 420px"
                     className="developer-card-photo"
@@ -112,7 +112,7 @@ export function TeamSection() {
               <span className="developer-card-art has-photo" aria-hidden="true">
                 <Image
                   src="/assets/images/joao-marcelo.webp"
-                  width={600}
+                  width={423}
                   height={800}
                   sizes="(max-width: 640px) 80vw, 420px"
                   className="developer-card-photo"
@@ -155,7 +155,7 @@ export function TeamSection() {
               <span className="developer-card-art has-photo" aria-hidden="true">
                 <Image
                   src="/assets/images/Icaro.webp"
-                  width={600}
+                  width={349}
                   height={800}
                   sizes="(max-width: 640px) 80vw, 420px"
                   className="developer-card-photo"
@@ -191,7 +191,7 @@ export function TeamSection() {
               <span className="developer-card-art has-photo" aria-hidden="true">
                 <Image
                   src="/assets/images/Carlos.webp"
-                  width={800}
+                  width={374}
                   height={800}
                   sizes="(max-width: 640px) 80vw, 420px"
                   className="developer-card-photo"
@@ -232,7 +232,7 @@ export function TeamSection() {
                 <span className="developer-card-art has-photo" aria-hidden="true">
                   <Image
                     src="/assets/images/felipe-serejo.webp"
-                    width={458}
+                    width={547}
                     height={800}
                     sizes="(max-width: 640px) 80vw, 420px"
                     className="developer-card-photo"
@@ -343,7 +343,7 @@ export function TeamSection() {
               <span className="developer-card-art has-photo" aria-hidden="true">
                 <Image
                   src="/assets/images/Davi.webp"
-                  width={594}
+                  width={564}
                   height={800}
                   sizes="(max-width: 640px) 80vw, 420px"
                   className="developer-card-photo"
@@ -380,7 +380,7 @@ export function TeamSection() {
             <span className="developer-card-art has-photo" aria-hidden="true">
               <Image
                 src="/assets/images/reony.webp"
-                width={800}
+                width={291}
                 height={800}
                 sizes="(max-width: 640px) 80vw, 420px"
                 className="developer-card-photo"

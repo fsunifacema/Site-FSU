@@ -1640,16 +1640,13 @@ body {
       object-position: right bottom;
     }
 
-    &.developer-card--reony:not(.is-active) .developer-card-photo {
-      left: calc(50% + 20px);
-      width: 350px;
-      height: 350px;
-    }
-
     &.developer-card--thiago.is-active .developer-card-photo,
+    &.developer-card--icaro.is-active .developer-card-photo,
+    &.developer-card--felipe.is-active .developer-card-photo,
     &.developer-card--carlos.is-active .developer-card-photo,
     &.developer-card--marcelo.is-active .developer-card-photo,
-    &.developer-card--davi.is-active .developer-card-photo {
+    &.developer-card--davi.is-active .developer-card-photo,
+    &.developer-card--reony.is-active .developer-card-photo {
       object-position: center bottom;
     }
 
@@ -2499,7 +2496,15 @@ body {
       object-position: right bottom;
     }
 
-    & .developer-card--felipe.is-active .developer-card-photo {
+    & .developer-card:is(
+        .developer-card--thiago,
+        .developer-card--icaro,
+        .developer-card--felipe,
+        .developer-card--carlos,
+        .developer-card--marcelo,
+        .developer-card--davi,
+        .developer-card--reony
+      ).is-active .developer-card-photo {
       object-position: center bottom;
     }
 
@@ -2565,31 +2570,6 @@ body {
   }
 }
 
-.developers-section
-  .developer-card:is(
-    .developer-card--icaro,
-    .developer-card--felipe,
-    .developer-card--davi,
-    .developer-card--marcelo
-  ).is-active {
-  & .developer-card-art.has-photo {
-    transform: none;
-  }
-
-  & .developer-card-photo {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center top;
-  }
-
-  &.developer-card--icaro .developer-card-photo {
-    object-position: 55% 28%;
-  }
-  &.developer-card--felipe .developer-card-photo {
-    object-position: 48% 5%;
-  }
-}
 
 @media (prefers-reduced-motion: reduce) {
   .developers-section .developer-card,
